@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 310" role="img" aria-labelledby="title desc">
+  <title id="title">AI and system authority boundaries</title>
+  <desc id="desc">AI interpretation passes through schema validation, deterministic policy, and a durable workflow before an external action. Human oversight and observability span the process.</desc>
+  <defs><linearGradient id="a" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#2dd4bf"/><stop offset="1" stop-color="#60a5fa"/></linearGradient></defs>
+  <rect width="1200" height="310" rx="22" fill="#081321"/>
+  <text x="48" y="48" fill="#91a8be" font-family="ui-monospace, monospace" font-size="12" letter-spacing="2">A TRUST BOUNDARY, NOT A PROMPT CHAIN</text>
+  <g fill="none" stroke="url(#a)" stroke-width="3"><path d="M230 151H335M505 151H610M780 151H885M1055 151H1080"/><path d="M325 143l10 8-10 8M600 143l10 8-10 8M875 143l10 8-10 8M1102 143l10 8-10 8"/></g>
+  <g font-family="Inter, Segoe UI, Arial, sans-serif" text-anchor="middle">
+    <g><rect x="48" y="94" width="182" height="114" rx="14" fill="#10283a" stroke="#2dd4bf"/><text x="139" y="132" fill="#2dd4bf" font-size="13" font-weight="700">01 / INTERPRET</text><text x="139" y="160" fill="#f8fafc" font-size="19" font-weight="650">AI / LLM</text><text x="139" y="184" fill="#9fb4c8" font-size="11">Intent · extraction · draft</text></g>
+    <g><rect x="335" y="94" width="170" height="114" rx="14" fill="#10283a" stroke="#36b9d1"/><text x="420" y="132" fill="#67d9e8" font-size="13" font-weight="700">02 / VALIDATE</text><text x="420" y="160" fill="#f8fafc" font-size="19" font-weight="650">Schema</text><text x="420" y="184" fill="#9fb4c8" font-size="11">Types · allowed shape</text></g>
+    <g><rect x="610" y="94" width="170" height="114" rx="14" fill="#10283a" stroke="#60a5fa"/><text x="695" y="132" fill="#60a5fa" font-size="13" font-weight="700">03 / AUTHORIZE</text><text x="695" y="160" fill="#f8fafc" font-size="19" font-weight="650">Policy</text><text x="695" y="184" fill="#9fb4c8" font-size="11">Rules · consent · safety</text></g>
+    <g><rect x="885" y="94" width="170" height="114" rx="14" fill="#10283a" stroke="#a78bfa"/><text x="970" y="132" fill="#c4b5fd" font-size="13" font-weight="700">04 / EXECUTE</text><text x="970" y="160" fill="#f8fafc" font-size="19" font-weight="650">Durable flow</text><text x="970" y="184" fill="#9fb4c8" font-size="11">Idempotency · audit</text></g>
+    <g><rect x="1080" y="94" width="90" height="114" rx="14" fill="#14283a" stroke="#fbbf24"/><text x="1125" y="132" fill="#fbbf24" font-size="12" font-weight="700">EXTERNAL</text><text x="1125" y="160" fill="#f8fafc" font-size="18" font-weight="650">SYSTEM</text><text x="1125" y="184" fill="#9fb4c8" font-size="11">TMS / API</text></g>
+  </g>
+  <path d="M48 244H1150" stroke="#64748b" stroke-opacity=".5" stroke-width="1.5" stroke-dasharray="6 7"/>
+  <g font-family="Inter, Segoe UI, Arial, sans-serif" font-size="13" fill="#c4d3e2">
+    <text x="50" y="275">Human oversight: review · pause · take over</text>
+    <text x="1148" y="275" text-anchor="end">Observability: logs · metrics · traces · reconciliation</text>
+  </g>
+</svg>

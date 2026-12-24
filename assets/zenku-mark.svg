@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 180" role="img" aria-labelledby="title">
+  <title id="title">ZENKU geometric Z mark</title>
+  <rect x="8" y="8" width="164" height="164" rx="32" fill="#EDEDF8" stroke="#DADAEA" stroke-width="2"/>
+  <path d="M50 52h80v14L68 128h62v-14H50v-14l62-48H50z" fill="#1B1D2B"/>
+  <path d="M113 114h17v14h-35z" fill="#4F45B4"/>
+  <path d="M50 139h80" stroke="#4F45B4" stroke-width="2"/>
+</svg>

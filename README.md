@@ -1,146 +1,154 @@
 <div align="center">
-  <img src="assets/profile-hero.svg" alt="Praneeth Gupta — AI systems, reliability engineering and quantum computing" width="100%" />
-
+  <img src="assets/portfolio/zenku-social.jpg" alt="ZENKU — Baratam Praneeth Gupta" width="100%" />
   <p>
-    <strong>Computer Science · AI Systems · Reliability & Security · Quantum Computing</strong>
+    <a href="https://praneeth-zenku-portfolio.tech/">PORTFOLIO</a>
+    &nbsp; / &nbsp;
+    <a href="https://github.com/Praneeth0910">GITHUB</a>
+    &nbsp; / &nbsp;
+    <a href="https://www.linkedin.com/in/baratam-praneeth-gupta-zenku0910/">LINKEDIN</a>
+    &nbsp; / &nbsp;
+    <a href="mailto:praneeth.gupta09@gmail.com">EMAIL</a>
   </p>
-  <p>
-    <a href="https://praneeth-zenku-portfolio.tech/">Portfolio</a> ·
-    <a href="https://github.com/Praneeth0910">GitHub</a> ·
-    <a href="mailto:praneeth.gupta09@gmail.com">Email</a>
-  </p>
-  <p>
-    <img src="https://komarev.com/ghpvc/?username=Praneeth0910&style=flat&color=0f766e" alt="Profile views" />
-    <img src="https://img.shields.io/badge/building-with%20intent-0f766e?style=flat" alt="Building with intent" />
-    <img src="https://img.shields.io/badge/curiosity-always%20on-2563eb?style=flat" alt="Curiosity always on" />
-  </p>
+  <sub>FULL-STACK & MOBILE · AI / AGENT SYSTEMS · RELIABILITY · QUANTUM COMPUTING</sub>
 </div>
 
-## Hey, I'm Praneeth.
+---
 
-I'm a Computer Science undergrad at **SRM University-AP** and a **BS Data Science (Foundation) learner at IIT Madras**. I build across the boundary between applied AI and dependable software: agentic systems, reinforcement-learning environments, backend platforms, security-focused tooling, and quantum-computing prototypes.
+## 00 / About
 
-What I enjoy most is taking an ambiguous problem, figuring out what is actually true, and turning it into a system with clear boundaries, testable behaviour, and documentation that another engineer can trust.
+I'm Praneeth — a Computer Science student at **SRM University-AP**, also studying through the **BS (Foundation), Data Science and Applications programme at IIT Madras**.
 
-I'm especially interested in **AI systems engineering, backend/platform engineering, reliability, security, and quantum or scientific computing**.
+Most of my work sits between product engineering and research: mobile and web software, agent environments, secure execution, backend systems, and quantum experiments. I like getting close to the actual problem, writing down what the system must never do, and building from there.
 
-## What I work on
+I care about the interface, but I care just as much about what sits behind it: who owns the state, what happens when a dependency fails, and whether the result can be verified.
+
+## 01 / Selected work
+
+These are selected projects from the ZENKU portfolio. The cover art is part of the portfolio's visual system — abstract 3D artwork, **not screenshots of the applications**.
 
 <table>
   <tr>
-    <td width="33%" valign="top">
-      <h3>🤖 AI & agentic systems</h3>
-      Environments and tools where agents investigate, plan, act, and are evaluated against real system state—not just convincing text.
+    <td width="50%" valign="top">
+      <a href="https://praneeth-zenku-portfolio.tech/projects/oryzo_ai/">
+        <img src="assets/portfolio/goboxd.webp" alt="GoBoxd abstract 3D project cover" width="100%" />
+      </a>
+      <sub>01 — SYSTEMS / TEAM SUDO / 1ST PLACE</sub>
+      <h3>Goboxd</h3>
+      <p>A Go code-execution service for untrusted programs, using nsjail and Docker with bounded runtime resources and a pluggable language registry.</p>
+      <p><strong>Recognition:</strong> 1st Place, IITM Hackathon 2026. Team project.</p>
+      <a href="https://github.com/Praneeth0910/goboxd">REPOSITORY ↗</a>
+      &nbsp; · &nbsp;
+      <a href="https://praneeth-zenku-portfolio.tech/projects/oryzo_ai/">CASE STUDY ↗</a>
     </td>
-    <td width="33%" valign="top">
-      <h3>🛡️ Systems & reliability</h3>
-      APIs, secure execution, stateful workflows, failure recovery, observability, and the boundaries that keep automation safe.
+    <td width="50%" valign="top">
+      <a href="https://praneeth-zenku-portfolio.tech/projects/atlas_motion/">
+        <img src="assets/portfolio/incident-response.webp" alt="Incident Response RL abstract 3D project cover" width="100%" />
+      </a>
+      <sub>02 — REINFORCEMENT LEARNING / TEAM PROJECT / FINALIST</sub>
+      <h3>Incident Response RL Environment</h3>
+      <p>A Gymnasium benchmark for SRE agents: investigate under partial observability, avoid red herrings, handle compound incidents, and verify fixes against environment state.</p>
+      <p><strong>Recognition:</strong> Finalist, Meta × Hugging Face × PyTorch × Unsloth AI 2026. Team project.</p>
+      <a href="https://github.com/Praneeth0910/incident-response-env">REPOSITORY ↗</a>
+      &nbsp; · &nbsp;
+      <a href="https://praneeth-zenku-portfolio.tech/projects/atlas_motion/">CASE STUDY ↗</a>
     </td>
-    <td width="33%" valign="top">
-      <h3>⚛️ Quantum & scientific computing</h3>
-      Quantum simulation, VQE, quantum ML experiments, molecular workflows, and classical-versus-quantum comparisons.
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://praneeth-zenku-portfolio.tech/projects/of_the_oak/">
+        <img src="assets/portfolio/lara.webp" alt="LARA cross-device agent abstract 3D project cover" width="100%" />
+      </a>
+      <sub>03 — CROSS-DEVICE / HUMAN-IN-THE-LOOP / PROTOTYPE</sub>
+      <h3>LARA — Cross-Device Work Agent</h3>
+      <p>A phone-and-PC agent concept: the phone handles local perception through camera and voice; the PC handles files and execution. Consequential actions stay behind user approval.</p>
+      <p><strong>Context:</strong> iQOO Hackathon 2026, Productivity Track. Prototype / architecture showcase.</p>
+      <a href="https://praneeth-zenku-portfolio.tech/projects/of_the_oak/">CASE STUDY ↗</a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://praneeth-zenku-portfolio.tech/projects/everswap/">
+        <img src="assets/portfolio/quantum-catalyst.webp" alt="Quantum Catalyst Platform abstract 3D project cover" width="100%" />
+      </a>
+      <sub>04 — QUANTUM / SCIENTIFIC COMPUTING / RESEARCH</sub>
+      <h3>Quantum Catalyst Platform</h3>
+      <p>A research prototype combining VQE, quantum-ML workflows, molecular validation with RDKit, and classical baselines for catalyst exploration.</p>
+      <p><strong>Tools:</strong> Python, Qiskit, PennyLane, RDKit, Streamlit.</p>
+      <a href="https://github.com/Praneeth0910/Quantum_catalyst_platform-Using-qubits-emulation-and-QML-">REPOSITORY ↗</a>
+      &nbsp; · &nbsp;
+      <a href="https://praneeth-zenku-portfolio.tech/projects/everswap/">CASE STUDY ↗</a>
     </td>
   </tr>
 </table>
 
-## Selected work
+## 02 / Current engineering notes
 
-These are selected public repositories, not a claim that every idea is production software. I label the maturity of each project so the scope stays clear.
+**RelayX — [repository](https://github.com/Praneeth0910/RelayX)**
 
-| Project | What it explores | Stage |
-|---|---|---|
-| [**RelayX**](https://github.com/Praneeth0910/RelayX) | A multilingual non-delivery recovery platform. The LLM interprets customer intent; deterministic policy validates actions; durable workflows perform writes; the TMS remains authoritative. Includes action lifecycle, idempotency, reconciliation, consent, and human takeover design. | **Architecture-first baseline** · implementation not started |
-| [**SQLab**](https://github.com/Praneeth0910/SQLab) | An OpenEnv environment where agents diagnose and repair PostgreSQL incidents across 17 fault scenarios. Uses a deterministic grader and anti-reward-hacking safeguards instead of an LLM judge. | **Implemented environment & evaluation** |
-| [**Incident Response Environment**](https://github.com/Praneeth0910/incident-response-env) | A team-built RL benchmark where agents investigate microservice incidents under partial observability, red herrings, multi-fault scenarios, and cascading failures. | **Team build / benchmark** |
-| [**Agentic Factory Gym**](https://github.com/Praneeth0910/Agentic-Factory-Gym) | An industrial fault-recovery environment with 20 scenarios, multi-modal telemetry, an explicit safety shield, and FastAPI plus Gradio interfaces. | **Team build / simulation** |
-| [**ClassroomGPT**](https://github.com/Praneeth0910/classroomgpt) | A Google Classroom assistant built with FastAPI and FastMCP. OAuth credentials stay server-side; read-only Classroom tools are separated from encrypted local academic context. | **Working software project** |
-| [**Quantum Catalyst Platform**](https://github.com/Praneeth0910/Quantum_catalyst_platform-Using-qubits-emulation-and-QML-) | A Streamlit research prototype combining VQE, Qiskit, quantum-ML workflows, RDKit molecule validation, visualisation, and classical baselines. | **Research prototype** |
-| [**PAEORA**](https://github.com/Praneeth0910/PAEORA) | An offline-first neurological self-tracking and rehabilitation concept, designed around privacy, cautious safety gates, and caregiver workflows. The current UI is illustrative/simulated—not a validated medical device. | **Research compendium & interactive prototype** |
-| [**TRACE**](https://github.com/Praneeth0910/Trace) | A railway safety and traffic-intelligence prototype exploring signal-conflict detection, routing risk, and decision support using simulated operational data. | **Prototype / team work** |
+A multilingual non-delivery recovery platform. Its current repository is an **architecture-first, pre-implementation baseline**: the design separates language understanding from authorization, makes external writes durable, and treats the transport-management system as the authority for shipment state.
 
-For the broader project gallery, demos, and technical write-ups, see **[my portfolio](https://praneeth-zenku-portfolio.tech/projects/)**.
+**SQLab — [repository](https://github.com/Praneeth0910/SQLab)**
 
-## How I approach engineering
+An OpenEnv environment for agents diagnosing PostgreSQL incidents across 17 fault types. The grader checks the database state, not whether an agent merely describes the right fix; reward shaping also includes anti-reward-hacking safeguards.
 
-I don't start with a framework choice. I start by reducing uncertainty.
+**PAEORA — [repository](https://github.com/Praneeth0910/PAEORA)**
 
-<div align="center">
-  <img src="assets/engineering-loop.svg" alt="Engineering loop: discover, gather evidence, model, design, build, verify, document and iterate" width="100%" />
-</div>
+A research compendium and interactive prototype for offline-first neurological self-tracking and rehabilitation workflows. The current UI is simulated; this is not a clinically validated medical device.
 
-1. **Understand the problem.** Identify the user, operating environment, failure cost, and what a useful outcome actually means.
-2. **Separate evidence from assumptions.** Record what is documented, what has been observed, what is inferred, and what still needs validation.
-3. **Model before scaling.** Define domain entities, state transitions, ownership, invariants, and trust boundaries before adding complexity.
-4. **Design failure paths early.** Consider retries, duplicate events, partial failure, uncertain outcomes, unsafe actions, and human intervention—not only the happy path.
-5. **Build in verifiable slices.** Prefer small interfaces, automated tests, reproducible experiments, and observable behaviour over impressive but untestable demos.
-6. **Document as the system changes.** Keep architecture notes, decision records, setup instructions, test evidence, limitations, and next actions close to the code.
-7. **Measure and revise.** Compare against a baseline, inspect failure cases, and change the design when evidence demands it.
+Other work in the portfolio includes [Digital Inheritance](https://github.com/Praneeth0910/Digital_will), [Agentic Factory Gym](https://github.com/Praneeth0910/Agentic-Factory-Gym), [TRACE](https://github.com/Praneeth0910/Trace), [RIPTIDE](https://praneeth-zenku-portfolio.tech/projects/spatial_fusion/), EV Shuttle Optimisation research, and the [Qiskit Fall Fest 2026 technical team](https://github.com/Praneeth0910/QisKit-Fall-Fest-2026-tech-team).
 
-## Engineering principles I try to follow
+## 03 / How I make engineering decisions
+
+I don't pick an architecture because it looks modern. I want a reason for every boundary.
 
 <div align="center">
-  <img src="assets/decision-boundaries.svg" alt="AI interpretation flows through schema validation and deterministic policy before a durable workflow can execute an external side effect, with human oversight and observability" width="100%" />
+  <img src="assets/decision-boundaries.svg" alt="RelayX architecture: interpretation, deterministic authorization, durable action, and external system of record, with human takeover and reconciliation" width="100%" />
 </div>
 
-- **AI can interpret; it should not automatically own authority.** For consequential actions, use constrained outputs, validation, deterministic policy, and explicit authorization.
-- **Make trust boundaries visible.** Minimise sensitive data, keep credentials server-side, define who can act, and make human takeover a real system state.
-- **Treat side effects as first-class records.** Use durable action state, idempotency keys, outbox patterns, and reconciliation where external systems can time out or return ambiguous results.
-- **Never promote an assumption into a fact.** Label implemented, simulated, planned, observed, and unproven behaviour separately.
-- **Reliability is part of the feature.** Error handling, tests, logs, metrics, recovery paths, and operational notes belong in the design—not in a last-minute polish pass.
-- **Documentation is an engineering output.** Each meaningful milestone should leave behind what changed, why it changed, what was verified, what remains uncertain, and what comes next.
+RelayX is a useful example of how I think about consequential automation:
 
-A few rules I keep coming back to: **a demo is not a production system; a passing test is not a production guarantee; and a model output is not authorization.**
+- **Interpretation is not authorization.** The model can extract intent and draft a response; it does not get unrestricted access to external APIs.
+- **State has an owner.** The TMS owns shipment state. RelayX owns conversation state, consent intent, and its action ledger.
+- **A side effect needs a durable record.** Actions use idempotency keys and an outbox so a process restart or duplicate event does not silently create a second operation.
+- **An ambiguous result stays ambiguous.** A timeout is not proof that a write failed. Reconcile against the system of record before deciding what happened.
+- **A human must be able to take over.** Takeover pauses automation and reminders; it is a real workflow state, not a note in the UI.
 
-## Tools I use
+The same checks show up in my other work: explicit resource limits in sandboxing, deterministic evaluation in agent environments, human confirmation around sensitive mobile workflows, and classical baselines in quantum experiments.
 
-<div align="center">
-  <img src="https://skillicons.dev/icons?i=python,cpp,c,java,go,ts,js,dart,flutter,react,fastapi,postgres,redis,sqlite,docker,linux,git,github&perline=9" alt="Languages and tools" />
-</div>
+## 04 / What I reach for
 
-<div align="center">
-  <img src="https://img.shields.io/badge/AI%20%26%20RL-PyTorch%20%7C%20Gymnasium-EE4C2C?style=flat-square" alt="AI and reinforcement learning" />
-  <img src="https://img.shields.io/badge/Quantum-Qiskit%20%7C%20VQE-6929C4?style=flat-square" alt="Quantum computing" />
-  <img src="https://img.shields.io/badge/Chemistry-RDKit-2E8B57?style=flat-square" alt="RDKit" />
-  <img src="https://img.shields.io/badge/Protocols-MCP%20%7C%20OpenEnv-2563EB?style=flat-square" alt="MCP and OpenEnv" />
-</div>
+| Area | Tools and technologies |
+|---|---|
+| **Languages** | C, C++, Java, Python, Go, JavaScript, TypeScript, SQL |
+| **Web & mobile** | React, Vite, Flutter, Node.js, Express, FastAPI |
+| **AI & research** | PyTorch, Gymnasium, reinforcement learning, Qiskit, PennyLane, VQE, RDKit |
+| **Systems** | PostgreSQL, MongoDB, Docker, Linux, Git, GitHub Actions |
 
-## GitHub activity
+I choose the tool around the constraint. The list is a map of what I've worked with, not a claim that every tool is an expert-level skill.
 
-I care more about meaningful engineering output than a coloured contribution grid. This section is here to make the work visible—not to encourage empty commits.
+## 05 / Outside the editor
 
-<div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Praneeth0910&show_icons=true&hide_border=true&include_all_commits=true&rank_icon=percentile&theme=transparent" alt="GitHub statistics" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Praneeth0910&layout=compact&langs_count=8&hide_border=true&theme=transparent" alt="Most used languages" />
-</div>
+- **SRM University-AP** — B.Tech, Computer Science and Engineering.
+- **IIT Madras** — BS (Foundation), Data Science and Applications.
+- **Aanu Tattva Lab** — Executive, Quantum Computing; research around variational quantum algorithms and QML benchmarks.
+- **Qiskit Fall Fest 2026** — Technical Program Cell Head; led the technical programme and final reporting.
 
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Praneeth0910&theme=github-compact&hide_border=true&area=true" alt="GitHub contribution activity graph" width="100%" />
-</div>
+Selected recognition: **1st Place** at IITM Hackathon 2026 (Goboxd, Team Sudo) · **Finalist** in the Meta × Hugging Face × PyTorch × Unsloth AI 2026 programme (Incident Response RL) · **2nd Place** at the SRM AP E-Cell Ideathon (TRACE).
 
-### Contribution grid — animated
+## 06 / Activity
 
-The snake animation is generated from the actual GitHub contribution calendar by a scheduled GitHub Actions workflow in this repository. It does not create commits to manufacture activity.
+A record of the work, not a target to optimise. The contribution animation is generated from GitHub's contribution calendar; it does not create commits.
 
 <div align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Praneeth0910/Praneeth0910/output/github-contribution-grid-snake-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Praneeth0910/Praneeth0910/output/github-contribution-grid-snake.svg" />
-    <img alt="Animated snake moving through my GitHub contribution grid" src="https://raw.githubusercontent.com/Praneeth0910/Praneeth0910/output/github-contribution-grid-snake.svg" width="100%" />
+    <img src="https://raw.githubusercontent.com/Praneeth0910/Praneeth0910/output/github-contribution-grid-snake.svg" alt="Animated GitHub contribution calendar" width="100%" />
   </picture>
 </div>
 
-## A little more about me
-
-- 🎓 **Education:** B.Tech Computer Science at SRM University-AP; BS Data Science (Foundation) track at IIT Madras.
-- 🧪 **Research interests:** agent evaluation, reinforcement learning, quantum algorithms, and scientific computing.
-- 🧰 **Engineering interests:** backend systems, secure runtimes, developer tooling, APIs, and reliability engineering.
-- 📝 **Working habit:** keep a decision trail; update the docs after meaningful work; make the next action explicit.
-
 <div align="center">
-  <h3>Have a problem worth engineering?</h3>
-  <p>I'm interested in thoughtful collaborations across AI systems, infrastructure, security, and scientific computing.</p>
-  <a href="https://praneeth-zenku-portfolio.tech/">Explore my work</a> ·
-  <a href="mailto:praneeth.gupta09@gmail.com">Get in touch</a>
-  <br /><br />
-  <sub>Built with curiosity, evidence, and a bias toward systems that hold up under pressure.</sub>
+  <sub>ZENKU / BARATAM PRANEETH GUPTA</sub>
+  <br />
+  <a href="https://praneeth-zenku-portfolio.tech/">OPEN THE PORTFOLIO ↗</a>
+  &nbsp; · &nbsp;
+  <a href="mailto:praneeth.gupta09@gmail.com">GET IN TOUCH ↗</a>
 </div>

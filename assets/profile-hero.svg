@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 350" role="img" aria-labelledby="title desc">
+  <title id="title">Praneeth Gupta — engineering at the intersection of AI and reliable systems</title>
+  <desc id="desc">A dark technical banner with a glowing network of connected nodes, system pathways, and the words Research, Design, Build, Verify.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#07111f"/><stop offset="0.55" stop-color="#0b1b2b"/><stop offset="1" stop-color="#10152b"/></linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#2dd4bf"/><stop offset="0.55" stop-color="#60a5fa"/><stop offset="1" stop-color="#a78bfa"/></linearGradient>
+    <radialGradient id="glow"><stop offset="0" stop-color="#2dd4bf" stop-opacity=".28"/><stop offset="1" stop-color="#2dd4bf" stop-opacity="0"/></radialGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#6b8299" stroke-opacity=".12" stroke-width="1"/></pattern>
+    <filter id="blur"><feGaussianBlur stdDeviation="20"/></filter>
+  </defs>
+  <rect width="1200" height="350" rx="26" fill="url(#bg)"/>
+  <rect width="1200" height="350" rx="26" fill="url(#grid)"/>
+  <circle cx="920" cy="145" r="210" fill="url(#glow)" filter="url(#blur)"/>
+  <g opacity=".32" fill="none" stroke="url(#accent)" stroke-width="1.5">
+    <path d="M690 45H820L875 100H1025L1090 165H1170"/><path d="M715 290H840L900 230H1030L1088 172"/>
+    <path d="M770 0V76L830 136V206L900 276V350"/><path d="M1015 0V48L965 98V160L1035 230V350"/>
+  </g>
+  <g fill="none" stroke="#74e6d1" stroke-opacity=".72" stroke-width="2">
+    <path d="M745 90L835 90L900 150L1000 150L1080 230"/><path d="M810 278L890 220L960 220L1045 135L1135 135"/>
+  </g>
+  <g fill="#07111f" stroke="url(#accent)" stroke-width="3">
+    <circle cx="745" cy="90" r="8"/><circle cx="835" cy="90" r="7"/><circle cx="900" cy="150" r="9"/><circle cx="1000" cy="150" r="7"/><circle cx="1080" cy="230" r="8"/>
+    <circle cx="810" cy="278" r="7"/><circle cx="890" cy="220" r="8"/><circle cx="960" cy="220" r="6"/><circle cx="1045" cy="135" r="7"/><circle cx="1135" cy="135" r="9"/>
+  </g>
+  <g fill="#9fb4c8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" letter-spacing="2">
+    <text x="70" y="76">ENGINEERING / PROFILE</text>
+    <text x="70" y="280">RESEARCH / DESIGN / BUILD / VERIFY</text>
+  </g>
+  <text x="66" y="166" fill="#f8fafc" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="55" font-weight="750" letter-spacing="1">PRANEETH GUPTA</text>
+  <rect x="70" y="190" width="480" height="4" rx="2" fill="url(#accent)"/>
+  <text x="70" y="235" fill="#c4d3e2" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="20">AI systems · reliability engineering · quantum computing</text>
+  <g transform="translate(70 310)" fill="#2dd4bf"><circle r="4"/><text x="14" y="5" fill="#8fa7bd" font-family="ui-monospace, monospace" font-size="12" letter-spacing="1">BUILDING SYSTEMS THAT CAN BE REASONED ABOUT</text></g>
+</svg>

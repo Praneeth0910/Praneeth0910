@@ -133,7 +133,15 @@ I choose the tool around the constraint. The list is a map of what I've worked w
 
 Selected recognition: **1st Place** at IITM Hackathon 2026 (Goboxd, Team Sudo) · **Finalist** in the Meta × Hugging Face × PyTorch × Unsloth AI 2026 programme (Incident Response RL) · **2nd Place** at the SRM AP E-Cell Ideathon (TRACE).
 
-## 06 / Activity
+## 06 / GitHub Wrapped 2026
+
+<div align="center">
+  <a href="https://git-wrapped.com/2026/Praneeth0910">
+    <img src="https://git-wrapped.com/api/github/wrapped-card?username=Praneeth0910&theme=2" alt="Praneeth0910's GitHub Wrapped 2026" width="100%" />
+  </a>
+</div>
+
+## 07 / Activity
 
 A record of the work, not a target to optimise. The contribution animation is generated from GitHub's contribution calendar; it does not create commits.
 
